@@ -170,8 +170,8 @@ const asset: AssetDefinition = {
     const titleY = yStart - Math.max(56, Math.round(contentSize * 0.082));
     const metaY = titleY + titleFontSize + Math.max(6, Math.round(contentSize * 0.01));
     const textGroupHeight = metaY + metaFontSize - titleY;
-    const squareX = xStart + gridWidth - textGroupHeight;
-    const squareY = titleY;
+    const squareX = xStart + gridWidth - textGroupHeight - 1;
+    const squareY = titleY - 1;
 
     return (
       <svg

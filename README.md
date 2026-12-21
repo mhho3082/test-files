@@ -36,7 +36,7 @@ Then, the generated files will be at `dist/`.
 
 - `grayscale-a4` — minimalist PDF with grayscale layout details
 - `pastel-blocks` — off-white pastel image variants with a 4x4 grid of golden-ratio rectangles, six dithering swatches and a grayscale gradient strip on the bottom row, left-aligned title/meta text, a right-aligned outlined square with diagonals, center crosshair ring and square marker, and outer dotted border
-- `default-avatar` — square grayscale avatar fixture
+- `default-avatar` — square grayscale avatar fixture with a top-left indicative title/meta text group
 
 ## Adding a new asset
 
