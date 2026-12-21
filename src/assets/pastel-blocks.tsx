@@ -30,8 +30,11 @@ const asset: AssetDefinition = {
     { suffix: "512x512", width: 512, height: 512 },
     { suffix: "1024x1024", width: 1024, height: 1024 },
     { suffix: "1600x1200", width: 1600, height: 1200 },
+    { suffix: "1200x1600", width: 1200, height: 1600 },
     { suffix: "1920x1080", width: 1920, height: 1080 },
+    { suffix: "1080x1920", width: 1080, height: 1920 },
     { suffix: "2560x1440", width: 2560, height: 1440 },
+    { suffix: "1440x2560", width: 1440, height: 2560 },
   ],
   scales: [1, 2],
   component: ({ width, height, contentWidth, contentHeight, scale, variant, outputFormat }) => {
